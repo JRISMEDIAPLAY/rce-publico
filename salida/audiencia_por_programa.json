@@ -1,11 +1,11 @@
 {
   "meta": {
     "estacion": "RCE 106.9 FM",
-    "generado": "2026-12-06T11:03:14Z",
-    "total_muestras": 1065,
+    "generado": "2026-12-06T19:25:03Z",
+    "total_muestras": 1066,
     "intervalo_minutos": 10,
     "desde": "2026-07-16T20:28+02:00",
-    "hasta": "2026-12-06T12:03+01:00"
+    "hasta": "2026-12-06T20:25+01:00"
   },
   "programas": [
     {
@@ -27,13 +27,13 @@
     {
       "programa": "Partido RCD Espanyol",
       "es_grabacion": false,
-      "muestras": 33,
-      "oyentes_medios": 19.5,
+      "muestras": 34,
+      "oyentes_medios": 19.2,
       "pico_oyentes": 77,
-      "unicos_medios": 16.3,
-      "minutos_escuchados_estimados": 6430,
+      "unicos_medios": 16.0,
+      "minutos_escuchados_estimados": 6520,
       "por_dia": {
-        "dom": 19.5
+        "dom": 19.2
       }
     },
     {
