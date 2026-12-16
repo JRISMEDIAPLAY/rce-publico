@@ -1,11 +1,11 @@
 {
   "meta": {
     "estacion": "RCE 106.9 FM",
-    "generado": "2026-12-16T07:32:42Z",
-    "total_muestras": 1083,
+    "generado": "2026-12-16T18:29:31Z",
+    "total_muestras": 1084,
     "intervalo_minutos": 10,
     "desde": "2026-07-16T20:28+02:00",
-    "hasta": "2026-12-16T08:32+01:00"
+    "hasta": "2026-12-16T19:29+01:00"
   },
   "programas": [
     {
@@ -175,13 +175,13 @@
     {
       "programa": "Scriu cu Cratima",
       "es_grabacion": false,
-      "muestras": 6,
-      "oyentes_medios": 9.5,
+      "muestras": 7,
+      "oyentes_medios": 9.4,
       "pico_oyentes": 11,
-      "unicos_medios": 7.0,
-      "minutos_escuchados_estimados": 570,
+      "unicos_medios": 6.9,
+      "minutos_escuchados_estimados": 660,
       "por_dia": {
-        "mie": 9.5
+        "mie": 9.4
       }
     },
     {
