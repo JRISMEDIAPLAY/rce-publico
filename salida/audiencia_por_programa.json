@@ -1,11 +1,11 @@
 {
   "meta": {
     "estacion": "RCE 106.9 FM",
-    "generado": "2026-12-19T07:08:49Z",
-    "total_muestras": 1096,
+    "generado": "2026-12-19T13:25:47Z",
+    "total_muestras": 1097,
     "intervalo_minutos": 10,
     "desde": "2026-07-16T20:28+02:00",
-    "hasta": "2026-12-19T08:08+01:00"
+    "hasta": "2026-12-19T14:25+01:00"
   },
   "programas": [
     {
@@ -331,11 +331,11 @@
     {
       "programa": "Sin programa (música)",
       "es_grabacion": false,
-      "muestras": 808,
+      "muestras": 809,
       "oyentes_medios": 9.9,
       "pico_oyentes": 114,
       "unicos_medios": 7.2,
-      "minutos_escuchados_estimados": 79710,
+      "minutos_escuchados_estimados": 79800,
       "por_dia": {
         "vie": 10.1,
         "sab": 11.1,
