@@ -1,11 +1,11 @@
 {
   "meta": {
     "estacion": "RCE 106.9 FM",
-    "generado": "2026-12-21T07:27:47Z",
-    "total_muestras": 1107,
+    "generado": "2026-12-21T17:01:14Z",
+    "total_muestras": 1108,
     "intervalo_minutos": 10,
     "desde": "2026-07-16T20:28+02:00",
-    "hasta": "2026-12-21T08:27+01:00"
+    "hasta": "2026-12-21T18:01+01:00"
   },
   "programas": [
     {
@@ -91,13 +91,13 @@
     {
       "programa": "El Club de Inventores",
       "es_grabacion": false,
-      "muestras": 3,
-      "oyentes_medios": 10.3,
+      "muestras": 4,
+      "oyentes_medios": 10.5,
       "pico_oyentes": 12,
-      "unicos_medios": 6.7,
-      "minutos_escuchados_estimados": 310,
+      "unicos_medios": 7.0,
+      "minutos_escuchados_estimados": 420,
       "por_dia": {
-        "lun": 10.3
+        "lun": 10.5
       }
     },
     {
