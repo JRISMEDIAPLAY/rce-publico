@@ -1,11 +1,11 @@
 {
   "meta": {
     "estacion": "RCE 106.9 FM",
-    "generado": "2026-12-22T12:15:22Z",
-    "total_muestras": 1111,
+    "generado": "2026-12-22T19:30:04Z",
+    "total_muestras": 1112,
     "intervalo_minutos": 10,
     "desde": "2026-07-16T20:28+02:00",
-    "hasta": "2026-12-22T13:15+01:00"
+    "hasta": "2026-12-22T20:30+01:00"
   },
   "programas": [
     {
@@ -259,11 +259,11 @@
     {
       "programa": "ADN Informativo (Virginia)",
       "es_grabacion": false,
-      "muestras": 5,
+      "muestras": 6,
       "oyentes_medios": 8.8,
       "pico_oyentes": 10,
-      "unicos_medios": 6.6,
-      "minutos_escuchados_estimados": 440,
+      "unicos_medios": 6.5,
+      "minutos_escuchados_estimados": 530,
       "por_dia": {
         "mar": 8.8
       }
