@@ -1,11 +1,11 @@
 {
   "meta": {
     "estacion": "RCE 106.9 FM",
-    "generado": "2026-12-24T11:01:08Z",
-    "total_muestras": 1119,
+    "generado": "2026-12-24T17:50:56Z",
+    "total_muestras": 1120,
     "intervalo_minutos": 10,
     "desde": "2026-07-16T20:28+02:00",
-    "hasta": "2026-12-24T12:01+01:00"
+    "hasta": "2026-12-24T18:50+01:00"
   },
   "programas": [
     {
@@ -125,6 +125,18 @@
       }
     },
     {
+      "programa": "El Club del Bienestar",
+      "es_grabacion": false,
+      "muestras": 7,
+      "oyentes_medios": 9.6,
+      "pico_oyentes": 11,
+      "unicos_medios": 6.6,
+      "minutos_escuchados_estimados": 670,
+      "por_dia": {
+        "jue": 9.6
+      }
+    },
+    {
       "programa": "La Corda Fluixa",
       "es_grabacion": false,
       "muestras": 4,
@@ -132,18 +144,6 @@
       "pico_oyentes": 12,
       "unicos_medios": 5.8,
       "minutos_escuchados_estimados": 380,
-      "por_dia": {
-        "jue": 9.5
-      }
-    },
-    {
-      "programa": "El Club del Bienestar",
-      "es_grabacion": false,
-      "muestras": 6,
-      "oyentes_medios": 9.5,
-      "pico_oyentes": 11,
-      "unicos_medios": 6.5,
-      "minutos_escuchados_estimados": 570,
       "por_dia": {
         "jue": 9.5
       }
