@@ -1,11 +1,11 @@
 {
   "meta": {
     "estacion": "RCE 106.9 FM",
-    "generado": "2026-12-25T09:38:57Z",
-    "total_muestras": 1123,
+    "generado": "2026-12-25T16:55:42Z",
+    "total_muestras": 1124,
     "intervalo_minutos": 10,
     "desde": "2026-07-16T20:28+02:00",
-    "hasta": "2026-12-25T10:38+01:00"
+    "hasta": "2026-12-25T17:55+01:00"
   },
   "programas": [
     {
@@ -115,13 +115,13 @@
     {
       "programa": "Starlink Talent",
       "es_grabacion": false,
-      "muestras": 13,
-      "oyentes_medios": 9.8,
+      "muestras": 14,
+      "oyentes_medios": 9.9,
       "pico_oyentes": 13,
-      "unicos_medios": 6.9,
-      "minutos_escuchados_estimados": 1270,
+      "unicos_medios": 7.0,
+      "minutos_escuchados_estimados": 1380,
       "por_dia": {
-        "vie": 9.8
+        "vie": 9.9
       }
     },
     {
