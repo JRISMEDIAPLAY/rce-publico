@@ -1,11 +1,11 @@
 {
   "meta": {
     "estacion": "RCE 106.9 FM",
-    "generado": "2026-12-28T07:05:00Z",
-    "total_muestras": 1136,
+    "generado": "2026-12-28T17:58:35Z",
+    "total_muestras": 1137,
     "intervalo_minutos": 10,
     "desde": "2026-07-16T20:28+02:00",
-    "hasta": "2026-12-28T08:04+01:00"
+    "hasta": "2026-12-28T18:58+01:00"
   },
   "programas": [
     {
@@ -77,18 +77,6 @@
       }
     },
     {
-      "programa": "El Club de Inventores",
-      "es_grabacion": false,
-      "muestras": 4,
-      "oyentes_medios": 10.5,
-      "pico_oyentes": 12,
-      "unicos_medios": 7.0,
-      "minutos_escuchados_estimados": 420,
-      "por_dia": {
-        "lun": 10.5
-      }
-    },
-    {
       "programa": "La Hora de Rosa",
       "es_grabacion": false,
       "muestras": 7,
@@ -110,6 +98,18 @@
       "minutos_escuchados_estimados": 820,
       "por_dia": {
         "mie": 10.2
+      }
+    },
+    {
+      "programa": "El Club de Inventores",
+      "es_grabacion": false,
+      "muestras": 5,
+      "oyentes_medios": 10.2,
+      "pico_oyentes": 12,
+      "unicos_medios": 6.8,
+      "minutos_escuchados_estimados": 510,
+      "por_dia": {
+        "lun": 10.2
       }
     },
     {
