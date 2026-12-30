@@ -1,11 +1,11 @@
 {
   "meta": {
     "estacion": "RCE 106.9 FM",
-    "generado": "2026-12-30T03:07:01Z",
-    "total_muestras": 1142,
+    "generado": "2026-12-30T10:59:08Z",
+    "total_muestras": 1143,
     "intervalo_minutos": 10,
     "desde": "2026-07-16T20:28+02:00",
-    "hasta": "2026-12-30T04:07+01:00"
+    "hasta": "2026-12-30T11:59+01:00"
   },
   "programas": [
     {
@@ -63,14 +63,14 @@
     {
       "programa": "Kapital Empresa",
       "es_grabacion": false,
-      "muestras": 34,
-      "oyentes_medios": 10.6,
+      "muestras": 35,
+      "oyentes_medios": 10.7,
       "pico_oyentes": 17,
-      "unicos_medios": 7.6,
-      "minutos_escuchados_estimados": 3610,
+      "unicos_medios": 7.7,
+      "minutos_escuchados_estimados": 3760,
       "por_dia": {
         "mar": 12.4,
-        "mie": 11.3,
+        "mie": 11.9,
         "jue": 9.3,
         "vie": 10.4,
         "lun": 10.3
