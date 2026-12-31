@@ -1,27 +1,27 @@
 {
   "meta": {
     "estacion": "RCE 106.9 FM",
-    "generado": "2026-12-31T04:05:40Z",
-    "total_muestras": 1146,
+    "generado": "2026-12-31T12:33:12Z",
+    "total_muestras": 1147,
     "intervalo_minutos": 10,
     "desde": "2026-07-16T20:28+02:00",
-    "hasta": "2026-12-31T05:05+01:00"
+    "hasta": "2026-12-31T13:33+01:00"
   },
   "programas": [
     {
       "programa": "La Grada",
       "es_grabacion": false,
-      "muestras": 70,
-      "oyentes_medios": 85.7,
+      "muestras": 71,
+      "oyentes_medios": 85.2,
       "pico_oyentes": 140,
-      "unicos_medios": 77.8,
-      "minutos_escuchados_estimados": 59990,
+      "unicos_medios": 77.4,
+      "minutos_escuchados_estimados": 60500,
       "por_dia": {
         "vie": 93.1,
         "mie": 80.2,
         "lun": 97.0,
         "mar": 91.2,
-        "jue": 69.5
+        "jue": 68.1
       }
     },
     {
